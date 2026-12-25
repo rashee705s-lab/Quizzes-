@@ -18,12 +18,17 @@
   .m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","Times New Roman",serif;font-weight:700;color:#0b4f8a;white-space:nowrap}
   sup,sub{font-size:72%;line-height:0}
   .wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+
+  /* header */
   .hero{background:var(--navy);color:#fff;border-radius:16px;padding:26px 26px 22px;position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(29,53,87,.18)}
   .hero::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--gold)}
   .hero .kicker{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.3px}
   .hero h1{margin:6px 0 4px;font-size:28px;font-weight:800}
   .hero p{margin:0;color:#d6e2f3;font-size:15px}
+
   .card{background:var(--card);border-radius:16px;padding:24px;margin-top:18px;box-shadow:0 4px 18px rgba(16,24,40,.06);border:1px solid var(--line)}
+
+  /* start screen */
   .info{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 20px}
   .info div{background:var(--gold-soft);border-radius:12px;padding:12px;text-align:center}
   .info b{display:block;font-size:22px;color:var(--navy)}
@@ -31,6 +36,8 @@
   label.name{display:block;font-weight:700;margin-bottom:6px}
   input[type=text]{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;outline:none}
   input[type=text]:focus{border-color:var(--navy)}
+
+  /* buttons */
   .btn{border:0;border-radius:10px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer;transition:transform .08s, background .2s, opacity .2s}
   .btn:active{transform:scale(.98)}
   .btn-primary{background:var(--navy);color:#fff}
@@ -39,10 +46,14 @@
   .btn-ghost{background:#eef1f6;color:var(--navy)}
   .btn:disabled{opacity:.4;cursor:not-allowed}
   .row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+
+  /* progress */
   .progress{height:8px;background:#e7ebf2;border-radius:99px;overflow:hidden;margin:4px 0 14px}
   .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),#f3c06f);transition:width .3s}
   .meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
   .tag{direction:ltr;display:inline-block;background:#eef1f6;color:var(--navy);border-radius:99px;padding:2px 12px;font-size:13px;font-weight:700}
+
+  /* question */
   .qnum{color:var(--red);font-weight:800;font-size:15px}
   .qtext{font-size:19px;font-weight:700;margin:6px 0 16px}
   .opts{display:grid;gap:10px}
@@ -55,12 +66,16 @@
   .opt.sel .dot{border-color:var(--navy)}
   .opt.sel .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--navy)}
   .opt.sel .letter{background:var(--navy);color:#fff}
+
+  /* navigator */
   .nav-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:18px}
   .nav-grid button{border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:6px 0;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:var(--mute)}
   .nav-grid button.done{background:var(--gold-soft);border-color:var(--gold);color:var(--ink)}
   .nav-grid button.cur{outline:2px solid var(--navy);outline-offset:1px;color:var(--navy)}
   .hint{font-size:13px;color:var(--mute);margin-top:8px}
   .warn{background:var(--red-soft);color:var(--red);border-radius:10px;padding:10px 14px;margin-top:14px;font-weight:700;display:none}
+
+  /* result */
   .score-ring{width:170px;height:170px;margin:4px auto 8px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c,var(--green)) calc(var(--p)*1%), #e7ebf2 0)}
   .score-ring div{width:138px;height:138px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
   .score-ring b{font-size:34px;color:var(--navy);line-height:1}
@@ -73,6 +88,7 @@
   .s-ok{background:var(--green-soft);color:var(--green)}
   .s-no{background:var(--red-soft);color:var(--red)}
   .s-skip{background:#eef1f6;color:var(--navy)}
+
   .filter{display:flex;gap:8px;margin:18px 0 10px;flex-wrap:wrap}
   .filter button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:5px 14px;font:inherit;font-size:14px;cursor:pointer}
   .filter button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
@@ -86,6 +102,7 @@
   .review .exp{background:#f7f8fb;border-radius:8px;padding:8px 12px;margin-top:8px;font-size:15px}
   .hidden{display:none!important}
   footer{text-align:center;color:var(--mute);font-size:13px;margin-top:22px}
+
   @media (max-width:560px){
     body{font-size:16px}
     .hero h1{font-size:23px}
@@ -98,11 +115,14 @@
 </head>
 <body>
 <div class="wrap">
+
   <header class="hero">
     <div class="kicker">PMAT 101 · Chapter 1 · Easy Quiz</div>
     <h1>اختبار الفصل الأول <span style="display:inline-block;background:#2f9e5f;color:#fff;border-radius:10px;padding:0 12px;font-size:19px;vertical-align:middle;margin-right:6px">المستوى السهل</span></h1>
     <p>تعاريف وقوانين أساسية لتثبيت الفهم</p>
   </header>
+
+  <!-- ===== Start screen ===== -->
   <section id="start" class="card">
     <h2 style="margin:0 0 4px;font-size:21px">أهلاً بك 👋</h2>
     <p style="margin:0;color:var(--mute)">اقرأ كل سؤال جيداً واختر الإجابة الصحيحة. يظهر الشرح مباشرة بعد إجابتك، ولا يمكن تعديلها بعد الاختيار.</p>
@@ -115,6 +135,8 @@
     <input type="text" id="studentName" placeholder="اكتب اسمك هنا" autocomplete="off">
     <div style="margin-top:18px"><button class="btn btn-primary" id="startBtn" style="width:100%">ابدأ الاختبار · Start Quiz</button></div>
   </section>
+
+  <!-- ===== Quiz screen ===== -->
   <section id="quiz" class="card hidden">
     <div class="meta"><span id="counter"></span><span id="answeredCount"></span></div>
     <div class="progress"><i id="bar"></i></div>
@@ -124,15 +146,20 @@
     </div>
     <div class="qtext" id="qtext"></div>
     <div class="opts" id="opts"></div>
+
     <div class="row" style="margin-top:20px">
       <button class="btn btn-ghost" id="prevBtn">→ السابق · Back</button>
       <button class="btn btn-primary" id="nextBtn">التالي · Next ←</button>
     </div>
+
     <div class="nav-grid" id="navGrid"></div>
     <div class="hint">الأرقام الملوّنة تعني أنك أجبت عليها. اضغط على أي رقم للانتقال إليه.</div>
+
     <div class="warn" id="warn"></div>
     <div style="margin-top:16px"><button class="btn btn-gold" id="submitBtn" style="width:100%">إرسال وعرض النتيجة · Submit</button></div>
   </section>
+
+  <!-- ===== Result screen ===== -->
   <section id="result" class="card hidden">
     <div class="score-ring" id="ring"><div><b id="scoreTxt" dir="ltr" style="unicode-bidi:isolate"></b><span id="pctTxt"></span></div></div>
     <div class="verdict" id="verdict"></div>
@@ -143,6 +170,7 @@
       <div class="s-skip"><b id="nSkip"></b>بدون إجابة</div>
     </div>
     <button class="btn btn-primary" id="retakeBtn" style="width:100%">🔄 إعادة الاختبار · Retake</button>
+
     <h3 style="margin:24px 0 0;font-size:18px">مراجعة الإجابات · Review</h3>
     <div class="filter" id="filter">
       <button data-f="all" class="on">الكل</button>
@@ -152,35 +180,196 @@
     <div id="reviewList"></div>
     <button class="btn btn-ghost" id="retakeBtn2" style="width:100%;margin-top:8px">🔄 إعادة الاختبار · Retake</button>
   </section>
+
   <footer>PMAT 101 · Chapter 1 · Easy Quiz</footer>
 </div>
+
 <script>
+/* ------------------------------------------------------------------
+   بنك الأسئلة: أول خيار في كل سؤال هو الإجابة الصحيحة،
+   والصفحة تخلط ترتيب الخيارات تلقائياً في كل محاولة.
+------------------------------------------------------------------ */
 const M = s => `<span class="m">${s}</span>`;
 const QUESTIONS = [
- {"t":"★ KEY TOPIC · Sets","q":"إذا كانت <span class=\"m\" dir=\"ltr\">A={2,5,8,11}</span> و <span class=\"m\" dir=\"ltr\">B={5,11,14}</span> فإن <span class=\"m\" dir=\"ltr\">A∩B</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">If <span class=\"m\">A={2,5,8,11}</span> and <span class=\"m\">B={5,11,14}</span>, then <span class=\"m\">A∩B</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">{5,11}</span>","<span class=\"m\" dir=\"ltr\">{2,5,8,11,14}</span>","<span class=\"m\" dir=\"ltr\">{2,8}</span>","<span class=\"m\" dir=\"ltr\">{14}</span>"],"e":"العنصران <span class=\"m\" dir=\"ltr\">5</span> و <span class=\"m\" dir=\"ltr\">11</span> فقط موجودان في المجموعتين.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Only <span class=\"m\">5</span> and <span class=\"m\">11</span> are in both sets.</div>"},
- {"t":"★ KEY TOPIC · Sets","q":"إذا كانت <span class=\"m\" dir=\"ltr\">A={1,3,5}</span> و <span class=\"m\" dir=\"ltr\">B={3,6}</span> فإن <span class=\"m\" dir=\"ltr\">A∪B</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">If <span class=\"m\">A={1,3,5}</span> and <span class=\"m\">B={3,6}</span>, then <span class=\"m\">A∪B</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">{1,3,5,6}</span>","<span class=\"m\" dir=\"ltr\">{3}</span>","<span class=\"m\" dir=\"ltr\">{1,5,6}</span>","<span class=\"m\" dir=\"ltr\">{1,3,5}</span>"],"e":"الاتحاد كل العناصر، و <span class=\"m\" dir=\"ltr\">3</span> تكتب مرة واحدة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The union has all elements; <span class=\"m\">3</span> is written once.</div>"},
- {"t":"★ KEY TOPIC · Complement","q":"<span class=\"m\" dir=\"ltr\">U={1,2,3,4,5,6,7}</span> و <span class=\"m\" dir=\"ltr\">A={2,4,6}</span>، فإن <span class=\"m\" dir=\"ltr\">Ā</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">U={1,2,3,4,5,6,7}</span>, <span class=\"m\">A={2,4,6}</span>. The complement <span class=\"m\">Ā</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">{1,3,5,7}</span>","<span class=\"m\" dir=\"ltr\">{2,4,6}</span>","<span class=\"m\" dir=\"ltr\">{1,3,5}</span>","<span class=\"m\" dir=\"ltr\">{7}</span>"],"e":"نأخذ ما في <span class=\"m\" dir=\"ltr\">U</span> وليس في <span class=\"m\" dir=\"ltr\">A</span>.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Take what is in <span class=\"m\">U</span> but not in <span class=\"m\">A</span>.</div>"},
- {"t":"Number Sets","q":"العدد <span class=\"m\" dir=\"ltr\">√7</span> ينتمي إلى:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">√7</span> belongs to:</div>","o":["<span class=\"m\" dir=\"ltr\">𝕀</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>","<span class=\"m\" dir=\"ltr\">ℚ</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>","<span class=\"m\" dir=\"ltr\">ℤ</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>","<span class=\"m\" dir=\"ltr\">𝕎</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>"],"e":"<span class=\"m\" dir=\"ltr\">7</span> ليس مربعاً كاملاً، فجذره غير نسبي، وكل غير نسبي حقيقي.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">7</span> is not a perfect square, so <span class=\"m\">√7</span> is irrational, hence real.</div>"},
- {"t":"★ KEY TOPIC · Absolute Value","q":"قيمة <span class=\"m\" dir=\"ltr\">|−17|</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The value of <span class=\"m\">|−17|</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">17</span>","<span class=\"m\" dir=\"ltr\">−17</span>","<span class=\"m\" dir=\"ltr\">0</span>","<span class=\"m\" dir=\"ltr\">1/17</span>"],"e":"القيمة المطلقة لا تكون سالبة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Absolute value is never negative.</div>"},
- {"t":"★ KEY TOPIC · Distance","q":"المسافة بين <span class=\"m\" dir=\"ltr\">−4</span> و <span class=\"m\" dir=\"ltr\">9</span> على خط الأعداد:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Distance between <span class=\"m\">−4</span> and <span class=\"m\">9</span> on the number line:</div>","o":["<span class=\"m\" dir=\"ltr\">13</span>","<span class=\"m\" dir=\"ltr\">5</span>","<span class=\"m\" dir=\"ltr\">−13</span>","<span class=\"m\" dir=\"ltr\">−5</span>"],"e":"<span class=\"m\" dir=\"ltr\">|9−(−4)|=13</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">|9−(−4)|=13</span></div>"},
- {"t":"Exponents","q":"قيمة <span class=\"m\" dir=\"ltr\">−(2)<sup>3</sup></span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The value of <span class=\"m\">−(2)<sup>3</sup></span> =</div>","o":["<span class=\"m\" dir=\"ltr\">−8</span>","<span class=\"m\" dir=\"ltr\">8</span>","<span class=\"m\" dir=\"ltr\">−6</span>","<span class=\"m\" dir=\"ltr\">6</span>"],"e":"نحسب <span class=\"m\" dir=\"ltr\">2<sup>3</sup>=8</span> ثم نضع إشارة السالب.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Compute <span class=\"m\">2<sup>3</sup>=8</span>, then apply the negative sign.</div>"},
- {"t":"★ KEY TOPIC · Polynomials","q":"أي مما يلي وحيدة حد (monomial)؟<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Which is a monomial?</div>","o":["<span class=\"m\" dir=\"ltr\">5x<sup>4</sup></span>","<span class=\"m\" dir=\"ltr\">x+1</span>","<span class=\"m\" dir=\"ltr\">3x<sup>−2</sup></span>","<span class=\"m\" dir=\"ltr\">4x<sup>(1/2)</sup></span>"],"e":"حد واحد وأسه عدد كلي. <span class=\"m\" dir=\"ltr\">x+1</span> ثنائية الحد.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">One term with a whole-number exponent.</div>"},
- {"t":"★ KEY TOPIC · Polynomials","q":"درجة <span class=\"m\" dir=\"ltr\">4x<sup>5</sup>−2x<sup>2</sup>+7</span> هي:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The degree of <span class=\"m\">4x<sup>5</sup>−2x<sup>2</sup>+7</span> is:</div>","o":["<span class=\"m\" dir=\"ltr\">5</span>","<span class=\"m\" dir=\"ltr\">4</span>","<span class=\"m\" dir=\"ltr\">7</span>","<span class=\"m\" dir=\"ltr\">2</span>"],"e":"أعلى أس هو <span class=\"m\" dir=\"ltr\">5</span>، أما <span class=\"m\" dir=\"ltr\">4</span> فهو المعامل الرئيسي.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The highest exponent is <span class=\"m\">5</span>; <span class=\"m\">4</span> is the leading coefficient.</div>"},
- {"t":"★ KEY TOPIC · Special Products","q":"<span class=\"m\" dir=\"ltr\">(x−5)(x+5)</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(x−5)(x+5)</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−25</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+25</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−10x+25</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−10</span>"],"e":"فرق بين مربعين.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Difference of two squares.</div>"},
- {"t":"★ KEY TOPIC · Special Products","q":"<span class=\"m\" dir=\"ltr\">(x+4)<sup>2</sup></span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(x+4)<sup>2</sup></span> =</div>","o":["<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+8x+16</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+16</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+4x+16</span>","<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+8x+8</span>"],"e":"الحد الأوسط <span class=\"m\" dir=\"ltr\">2·4·x=8x</span>.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The middle term is <span class=\"m\">2·4·x=8x</span>.</div>"},
- {"t":"★ KEY TOPIC · Polynomials","q":"<span class=\"m\" dir=\"ltr\">(5x<sup>2</sup>+3x−2)−(2x<sup>2</sup>+x−2)</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(5x<sup>2</sup>+3x−2)−(2x<sup>2</sup>+x−2)</span> =</div>","o":["<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+2x</span>","<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+2x−4</span>","<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+4x−4</span>","<span class=\"m\" dir=\"ltr\">7x<sup>2</sup>+4x−4</span>"],"e":"نغير إشارات القوس الثاني: <span class=\"m\" dir=\"ltr\">−2x<sup>2</sup>−x+2</span> ثم نجمع.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Change the signs of the second bracket, then combine.</div>"},
- {"t":"Intervals","q":"الفترة <span class=\"m\" dir=\"ltr\">[3,8]</span> تعني:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The interval <span class=\"m\">[3,8]</span> means:</div>","o":["<span class=\"m\" dir=\"ltr\">3≤x≤8</span>","<span class=\"m\" dir=\"ltr\">3&lt;x&lt;8</span>","<span class=\"m\" dir=\"ltr\">3≤x&lt;8</span>","<span class=\"m\" dir=\"ltr\">3&lt;x≤8</span>"],"e":"القوس المربع يعني أن الطرف مشمول.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">A square bracket includes the endpoint.</div>"},
- {"t":"★ KEY TOPIC · Inequalities","q":"حل <span class=\"m\" dir=\"ltr\">−3x&lt;12</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Solve <span class=\"m\">−3x&lt;12</span></div>","o":["<span class=\"m\" dir=\"ltr\">x>−4</span>","<span class=\"m\" dir=\"ltr\">x&lt;−4</span>","<span class=\"m\" dir=\"ltr\">x>4</span>","<span class=\"m\" dir=\"ltr\">x&lt;4</span>"],"e":"القسمة على <span class=\"m\" dir=\"ltr\">−3</span> تقلب الإشارة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Dividing by <span class=\"m\">−3</span> flips the sign.</div>"},
- {"t":"★ KEY TOPIC · Absolute Value","q":"حل <span class=\"m\" dir=\"ltr\">|x|&lt;6</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Solve <span class=\"m\">|x|&lt;6</span></div>","o":["<span class=\"m\" dir=\"ltr\">(−6,6)</span>","<span class=\"m\" dir=\"ltr\">(−∞,6)</span>","<span class=\"m\" dir=\"ltr\">[−6,6]</span>","<span class=\"m\" dir=\"ltr\">(6,∞)</span>"],"e":"<span class=\"m\" dir=\"ltr\">−6&lt;x&lt;6</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">−6&lt;x&lt;6</span></div>"}
+ {
+  "t": "★ KEY TOPIC · Sets",
+  "q": "إذا كانت <span class=\"m\" dir=\"ltr\">A={2,5,8,11}</span> و <span class=\"m\" dir=\"ltr\">B={5,11,14}</span> فإن <span class=\"m\" dir=\"ltr\">A∩B</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">If <span class=\"m\">A={2,5,8,11}</span> and <span class=\"m\">B={5,11,14}</span>, then <span class=\"m\">A∩B</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">{5,11}</span>",
+   "<span class=\"m\" dir=\"ltr\">{2,5,8,11,14}</span>",
+   "<span class=\"m\" dir=\"ltr\">{2,8}</span>",
+   "<span class=\"m\" dir=\"ltr\">{14}</span>"
+  ],
+  "e": "العنصران <span class=\"m\" dir=\"ltr\">5</span> و <span class=\"m\" dir=\"ltr\">11</span> فقط موجودان في المجموعتين.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Only <span class=\"m\">5</span> and <span class=\"m\">11</span> are in both sets.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Sets",
+  "q": "إذا كانت <span class=\"m\" dir=\"ltr\">A={1,3,5}</span> و <span class=\"m\" dir=\"ltr\">B={3,6}</span> فإن <span class=\"m\" dir=\"ltr\">A∪B</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">If <span class=\"m\">A={1,3,5}</span> and <span class=\"m\">B={3,6}</span>, then <span class=\"m\">A∪B</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">{1,3,5,6}</span>",
+   "<span class=\"m\" dir=\"ltr\">{3}</span>",
+   "<span class=\"m\" dir=\"ltr\">{1,5,6}</span>",
+   "<span class=\"m\" dir=\"ltr\">{1,3,5}</span>"
+  ],
+  "e": "الاتحاد كل العناصر، و <span class=\"m\" dir=\"ltr\">3</span> تكتب مرة واحدة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The union has all elements; <span class=\"m\">3</span> is written once.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Complement",
+  "q": "<span class=\"m\" dir=\"ltr\">U={1,2,3,4,5,6,7}</span> و <span class=\"m\" dir=\"ltr\">A={2,4,6}</span>، فإن <span class=\"m\" dir=\"ltr\">Ā</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">U={1,2,3,4,5,6,7}</span>, <span class=\"m\">A={2,4,6}</span>. The complement <span class=\"m\">Ā</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">{1,3,5,7}</span>",
+   "<span class=\"m\" dir=\"ltr\">{2,4,6}</span>",
+   "<span class=\"m\" dir=\"ltr\">{1,3,5}</span>",
+   "<span class=\"m\" dir=\"ltr\">{7}</span>"
+  ],
+  "e": "نأخذ ما في <span class=\"m\" dir=\"ltr\">U</span> وليس في <span class=\"m\" dir=\"ltr\">A</span>.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Take what is in <span class=\"m\">U</span> but not in <span class=\"m\">A</span>.</div>"
+ },
+ {
+  "t": "Number Sets",
+  "q": "العدد <span class=\"m\" dir=\"ltr\">√7</span> ينتمي إلى:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">√7</span> belongs to:</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">𝕀</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>",
+   "<span class=\"m\" dir=\"ltr\">ℚ</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>",
+   "<span class=\"m\" dir=\"ltr\">ℤ</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>",
+   "<span class=\"m\" dir=\"ltr\">𝕎</span> و <span class=\"m\" dir=\"ltr\">ℝ</span> <bdi dir=\"ltr\">(and)</bdi>"
+  ],
+  "e": "<span class=\"m\" dir=\"ltr\">7</span> ليس مربعاً كاملاً، فجذره غير نسبي، وكل غير نسبي حقيقي.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">7</span> is not a perfect square, so <span class=\"m\">√7</span> is irrational, hence real.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Absolute Value",
+  "q": "قيمة <span class=\"m\" dir=\"ltr\">|−17|</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The value of <span class=\"m\">|−17|</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">17</span>",
+   "<span class=\"m\" dir=\"ltr\">−17</span>",
+   "<span class=\"m\" dir=\"ltr\">0</span>",
+   "<span class=\"m\" dir=\"ltr\">1/17</span>"
+  ],
+  "e": "القيمة المطلقة لا تكون سالبة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Absolute value is never negative.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Distance",
+  "q": "المسافة بين <span class=\"m\" dir=\"ltr\">−4</span> و <span class=\"m\" dir=\"ltr\">9</span> على خط الأعداد:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Distance between <span class=\"m\">−4</span> and <span class=\"m\">9</span> on the number line:</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">13</span>",
+   "<span class=\"m\" dir=\"ltr\">5</span>",
+   "<span class=\"m\" dir=\"ltr\">−13</span>",
+   "<span class=\"m\" dir=\"ltr\">−5</span>"
+  ],
+  "e": "<span class=\"m\" dir=\"ltr\">|9−(−4)|=13</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">|9−(−4)|=13</span></div>"
+ },
+ {
+  "t": "Exponents",
+  "q": "قيمة <span class=\"m\" dir=\"ltr\">−(2)<sup>3</sup></span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The value of <span class=\"m\">−(2)<sup>3</sup></span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">−8</span>",
+   "<span class=\"m\" dir=\"ltr\">8</span>",
+   "<span class=\"m\" dir=\"ltr\">−6</span>",
+   "<span class=\"m\" dir=\"ltr\">6</span>"
+  ],
+  "e": "نحسب <span class=\"m\" dir=\"ltr\">2<sup>3</sup>=8</span> ثم نضع إشارة السالب.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Compute <span class=\"m\">2<sup>3</sup>=8</span>, then apply the negative sign.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Polynomials",
+  "q": "أي مما يلي وحيدة حد (monomial)؟<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Which is a monomial?</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">5x<sup>4</sup></span>",
+   "<span class=\"m\" dir=\"ltr\">x+1</span>",
+   "<span class=\"m\" dir=\"ltr\">3x<sup>−2</sup></span>",
+   "<span class=\"m\" dir=\"ltr\">4x<sup>(1/2)</sup></span>"
+  ],
+  "e": "حد واحد وأسه عدد كلي. <span class=\"m\" dir=\"ltr\">x+1</span> ثنائية الحد.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">One term with a whole-number exponent.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Polynomials",
+  "q": "درجة <span class=\"m\" dir=\"ltr\">4x<sup>5</sup>−2x<sup>2</sup>+7</span> هي:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The degree of <span class=\"m\">4x<sup>5</sup>−2x<sup>2</sup>+7</span> is:</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">5</span>",
+   "<span class=\"m\" dir=\"ltr\">4</span>",
+   "<span class=\"m\" dir=\"ltr\">7</span>",
+   "<span class=\"m\" dir=\"ltr\">2</span>"
+  ],
+  "e": "أعلى أس هو <span class=\"m\" dir=\"ltr\">5</span>، أما <span class=\"m\" dir=\"ltr\">4</span> فهو المعامل الرئيسي.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The highest exponent is <span class=\"m\">5</span>; <span class=\"m\">4</span> is the leading coefficient.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Special Products",
+  "q": "<span class=\"m\" dir=\"ltr\">(x−5)(x+5)</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(x−5)(x+5)</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−25</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+25</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−10x+25</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>−10</span>"
+  ],
+  "e": "فرق بين مربعين.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Difference of two squares.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Special Products",
+  "q": "<span class=\"m\" dir=\"ltr\">(x+4)<sup>2</sup></span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(x+4)<sup>2</sup></span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+8x+16</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+16</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+4x+16</span>",
+   "<span class=\"m\" dir=\"ltr\">x<sup>2</sup>+8x+8</span>"
+  ],
+  "e": "الحد الأوسط <span class=\"m\" dir=\"ltr\">2·4·x=8x</span>.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The middle term is <span class=\"m\">2·4·x=8x</span>.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Polynomials",
+  "q": "<span class=\"m\" dir=\"ltr\">(5x<sup>2</sup>+3x−2)−(2x<sup>2</sup>+x−2)</span> =<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">(5x<sup>2</sup>+3x−2)−(2x<sup>2</sup>+x−2)</span> =</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+2x</span>",
+   "<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+2x−4</span>",
+   "<span class=\"m\" dir=\"ltr\">3x<sup>2</sup>+4x−4</span>",
+   "<span class=\"m\" dir=\"ltr\">7x<sup>2</sup>+4x−4</span>"
+  ],
+  "e": "نغير إشارات القوس الثاني: <span class=\"m\" dir=\"ltr\">−2x<sup>2</sup>−x+2</span> ثم نجمع.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Change the signs of the second bracket, then combine.</div>"
+ },
+ {
+  "t": "Intervals",
+  "q": "الفترة <span class=\"m\" dir=\"ltr\">[3,8]</span> تعني:<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">The interval <span class=\"m\">[3,8]</span> means:</div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">3≤x≤8</span>",
+   "<span class=\"m\" dir=\"ltr\">3&lt;x&lt;8</span>",
+   "<span class=\"m\" dir=\"ltr\">3≤x&lt;8</span>",
+   "<span class=\"m\" dir=\"ltr\">3&lt;x≤8</span>"
+  ],
+  "e": "القوس المربع يعني أن الطرف مشمول.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">A square bracket includes the endpoint.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Inequalities",
+  "q": "حل <span class=\"m\" dir=\"ltr\">−3x&lt;12</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Solve <span class=\"m\">−3x&lt;12</span></div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">x>−4</span>",
+   "<span class=\"m\" dir=\"ltr\">x&lt;−4</span>",
+   "<span class=\"m\" dir=\"ltr\">x>4</span>",
+   "<span class=\"m\" dir=\"ltr\">x&lt;4</span>"
+  ],
+  "e": "القسمة على <span class=\"m\" dir=\"ltr\">−3</span> تقلب الإشارة.<div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Dividing by <span class=\"m\">−3</span> flips the sign.</div>"
+ },
+ {
+  "t": "★ KEY TOPIC · Absolute Value",
+  "q": "حل <span class=\"m\" dir=\"ltr\">|x|&lt;6</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\">Solve <span class=\"m\">|x|&lt;6</span></div>",
+  "o": [
+   "<span class=\"m\" dir=\"ltr\">(−6,6)</span>",
+   "<span class=\"m\" dir=\"ltr\">(−∞,6)</span>",
+   "<span class=\"m\" dir=\"ltr\">[−6,6]</span>",
+   "<span class=\"m\" dir=\"ltr\">(6,∞)</span>"
+  ],
+  "e": "<span class=\"m\" dir=\"ltr\">−6&lt;x&lt;6</span><div dir=\"ltr\" style=\"text-align:left;unicode-bidi:isolate\"><span class=\"m\">−6&lt;x&lt;6</span></div>"
+ }
 ];
+
+/* ------------------------------------------------------------------ */
 const $ = id => document.getElementById(id);
 const LETTERS = ["أ","ب","ج","د"];
-let order = [];
-let answers = [];
+let order = [];      // ترتيب الخيارات المخلوط لكل سؤال
+let answers = [];    // فهرس الخيار الأصلي الذي اختاره الطالب (أو null)
 let cur = 0;
 let studentName = "";
+
 function shuffle(a){ a=[...a]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+
 function show(id){ ["start","quiz","result"].forEach(s=>$(s).classList.toggle("hidden", s!==id)); window.scrollTo({top:0,behavior:"smooth"}); }
+
 function startQuiz(){
   studentName = $("studentName").value.trim();
   order = QUESTIONS.map(q => shuffle(q.o.map((_,i)=>i)));
@@ -191,6 +380,7 @@ function startQuiz(){
   $("warn").style.display="none";
   show("quiz");
 }
+
 function buildNav(){
   const g = $("navGrid"); g.innerHTML="";
   QUESTIONS.forEach((_,i)=>{
@@ -200,6 +390,7 @@ function buildNav(){
     g.appendChild(b);
   });
 }
+
 function render(){
   const q = QUESTIONS[cur];
   $("qnum").textContent = `السؤال ${cur+1}`;
@@ -209,6 +400,7 @@ function render(){
   const done = answers.filter(a=>a!==null).length;
   $("answeredCount").textContent = `أجبت على ${done} من ${QUESTIONS.length}`;
   $("bar").style.width = (done/QUESTIONS.length*100)+"%";
+
   const box=$("opts"); box.innerHTML="";
   order[cur].forEach((orig,pos)=>{
     const lab=document.createElement("label");
@@ -223,14 +415,17 @@ function render(){
     x.innerHTML=(a===0?'<span class="ok">✔ إجابة صحيحة · Correct</span>':'<span class="no">✘ إجابة خاطئة · Wrong.</span> <span class="ok">الصحيح: '+q.o[0]+'</span>')+'<div class="exp">💡 '+q.e+'</div>';
     box.appendChild(x);
   }
+
   $("prevBtn").disabled = cur===0;
   $("nextBtn").textContent = cur===QUESTIONS.length-1 ? "آخر سؤال" : "التالي · Next ←";
   $("nextBtn").disabled = cur===QUESTIONS.length-1;
+
   [...$("navGrid").children].forEach((b,i)=>{
     b.classList.toggle("done", answers[i]!==null);
     b.classList.toggle("cur", i===cur);
   });
 }
+
 let confirmSkip = false;
 function submit(){
   const missing = answers.map((a,i)=>a===null?i+1:null).filter(Boolean);
@@ -245,16 +440,19 @@ function submit(){
   confirmSkip = false;
   showResult();
 }
+
 function showResult(){
   const total = QUESTIONS.length;
   let ok=0, no=0, skip=0;
   answers.forEach(a=>{ if(a===null) skip++; else if(a===0) ok++; else no++; });
   const pct = Math.round(ok/total*100);
+
   $("scoreTxt").textContent = `${ok} / ${total}`;
   $("pctTxt").textContent = `${pct}%`;
   $("ring").style.setProperty("--p", pct);
   $("ring").style.setProperty("--c", pct>=80?"var(--green)":pct>=60?"var(--gold)":"var(--red)");
   $("nOk").textContent=ok; $("nNo").textContent=no; $("nSkip").textContent=skip;
+
   const who = studentName ? ` يا ${studentName}` : "";
   let v, s;
   if(pct>=90){ v=`ممتاز${who}! 🌟`; s="مستواك عالٍ جداً في هذا الفصل، استمر على هذا الأداء."; }
@@ -263,10 +461,12 @@ function showResult(){
   else { v=`لا بأس${who}، حاول مرة أخرى 💪`; s="ارجع للملخص والأمثلة المحلولة، ثم أعد الاختبار وستلاحظ الفرق."; }
   $("verdict").textContent = v;
   $("verdictSub").textContent = s;
+
   buildReview("all");
   [...$("filter").children].forEach(b=>b.classList.toggle("on", b.dataset.f==="all"));
   show("result");
 }
+
 function buildReview(f){
   const list=$("reviewList"); list.innerHTML="";
   QUESTIONS.forEach((q,i)=>{
@@ -285,6 +485,7 @@ function buildReview(f){
   });
   if(!list.children.length) list.innerHTML=`<p class="sub">لا توجد أسئلة في هذا التصنيف.</p>`;
 }
+
 $("startBtn").onclick=startQuiz;
 $("prevBtn").onclick=()=>{ if(cur>0){cur--;render();} };
 $("nextBtn").onclick=()=>{ if(cur<QUESTIONS.length-1){cur++;render();} };
